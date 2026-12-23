@@ -67,6 +67,6 @@
         "@rollup/plugin-terser": "^1.0.0",
         "@types/offscreencanvas": "^2019.7.3",
         "canvas": "^3.2.3",
-        "npm-check-updates": "^20.0.0"
+        "npm-check-updates": "^23.1.0"
     }
 }
